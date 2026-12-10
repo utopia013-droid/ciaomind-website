@@ -436,3 +436,18 @@ main input::placeholder,main textarea::placeholder { color:#50647c; }
 .btn-primary,.btn-secondary,main:not(:has(.editorial-home)) .bg-primary-coral { background:linear-gradient(120deg,#174a86,#28629b,#153a68); color:white; border:1px solid #a8d8ff66; }
 .btn-outline { color:#f2f7ff; border-color:#a8d8ff; }
 :focus-visible { outline-color:#a8d8ff; }
+
+/* European velvet blue — global brand finish */
+:root { --metal-base:#003399; --metal-deep:#071b50; --metal-panel:#102e70; --metal-silver:#e7edff; --metal-ice:#a9c7ff; --metal-finish:radial-gradient(ellipse at 82% 12%,#2458b8 0%,transparent 48%),linear-gradient(125deg,#071b50 0%,#003399 42%,#123d92 65%,#081d52 100%); }
+body,.editorial-home { background:var(--metal-finish); }
+header.site-header,header.site-header[data-brand-mode],header.site-header[data-brand-mode='rest'],header.site-header[data-brand-mode='expanded'],header.site-header[data-brand-mode='returning'],footer.site-footer,.brand-intro { background:linear-gradient(115deg,#071b50,#003399 58%,#102b68); color:#f5f7ff; }
+.hero-art { background:radial-gradient(ellipse at 78% 20%,#85aaff45,transparent 42%),linear-gradient(120deg,#061847 12%,#003399 48%,#285abd 72%,#0b225e); }
+.hero-art::after { background:linear-gradient(90deg,#061847e8 2%,#09245f80 48%,transparent 78%); }
+.arch { border-color:#a9c7ff70; background:linear-gradient(90deg,#3767bf33,#b6ceff44 16%,#17469c22 44%,#081c5080 85%); }
+.arch-three,.site-header #mobile-navigation { background:#102e70; }
+.worlds-section,.invitation-section { background:linear-gradient(120deg,#081e57,#003399); }
+.world-visual,.world-1 .world-visual,.world-2 .world-visual,.perspective-art { background:radial-gradient(ellipse at 68% 28%,#3869c2,transparent 55%),linear-gradient(135deg,#071b50,#003399 55%,#102b68); }
+main:not(:has(.editorial-home)) .bg-white:not(section),.card-modern,.card-3d,.glass-card { background:#102e70; }
+.btn-primary,.btn-secondary,main:not(:has(.editorial-home)) .bg-primary-coral { background:linear-gradient(120deg,#123b88,#2458b8,#102e70); }
+.brand-outer,.brand-core { fill:#a9c7ff; }
+.site-footer [class*="text-white/"] { color:#e7edff; }
