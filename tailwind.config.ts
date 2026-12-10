@@ -10,26 +10,26 @@ const config: Config = {
     extend: {
       colors: {
         primary: {
-          navy: '#0A1628',
-          'navy-light': '#1E3A5F',
-          coral: '#FF6B6B',
-          'coral-dark': '#E85555',
+          navy: '#104e70',
+          'navy-light': '#226d91',
+          coral: '#087a87',
+          'coral-dark': '#086675',
         },
         accent: {
-          teal: '#4ECDC4',
-          gold: '#FFD93D',
-          purple: '#A855F7',
+          teal: '#81d8d0',
+          gold: '#81d8d0',
+          purple: '#367ba4',
         },
         text: {
-          main: '#0F172A',
-          secondary: '#64748B',
-          light: '#F8FAFC',
-          muted: '#94A3B8',
+          main: '#123d55',
+          secondary: '#405e70',
+          light: '#eef7fa',
+          muted: '#647e90',
         },
         background: {
-          dark: '#0F172A',
-          'dark-light': '#1E293B',
-          light: '#F8FAFC',
+          dark: '#123d55',
+          'dark-light': '#164b69',
+          light: '#eef7fa',
           white: '#FFFFFF',
         },
         glass: {
@@ -80,12 +80,12 @@ const config: Config = {
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
         'gradient-conic': 'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
-        'gradient-hero': 'linear-gradient(135deg, #0A1628 0%, #1E3A5F 50%, #0F172A 100%)',
-        'gradient-accent': 'linear-gradient(135deg, #FF6B6B 0%, #A855F7 100%)',
+        'gradient-hero': 'linear-gradient(135deg, #104e70 0%, #226d91 50%, #123d55 100%)',
+        'gradient-accent': 'linear-gradient(135deg, #087a87 0%, #367ba4 100%)',
       },
       boxShadow: {
         'glass': '0 8px 32px 0 rgba(31, 38, 135, 0.15)',
-        'glow': '0 0 40px rgba(255, 107, 107, 0.3)',
+        'glow': '0 0 40px rgba(8, 122, 135, 0.3)',
         'card': '0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)',
         'card-hover': '0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)',
       },
