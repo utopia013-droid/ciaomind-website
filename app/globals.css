@@ -452,13 +452,13 @@ main:not(:has(.editorial-home)) .bg-white:not(section),.card-modern,.card-3d,.gl
 .brand-outer,.brand-core { fill:#a9c7ff; }
 .site-footer [class*="text-white/"] { color:#e7edff; }
 
-/* Champagne gold foil typography — on the existing EU velvet blue surfaces. */
+/* Pure gold typography — solid #FFD700 on EU velvet blue. */
 :root {
-  --foil-gold:#efd08b;
-  --foil-highlight:#fff0c4;
-  --foil-body:#f4e7c7;
-  --foil-muted:#e4d4ad;
-  --foil-finish:linear-gradient(112deg,#e4bc69 0%,#fff0c4 28%,#efd08b 52%,#fff1c8 68%,#e0b968 100%);
+  --foil-gold:#ffd700;
+  --foil-highlight:var(--foil-gold);
+  --foil-body:var(--foil-gold);
+  --foil-muted:var(--foil-gold);
+
   --color-text-main:var(--foil-body);
   --color-accent-gold:var(--foil-gold);
 }
@@ -485,34 +485,23 @@ main:not(:has(.editorial-home)) .text-primary-coral,main:not(:has(.editorial-hom
 .editorial-home .hero-intro,.editorial-body,.section-heading>p,.world-copy>p:last-of-type,.journal-entry p,
 .journal-entry time,.hero-scroll,.hero-edition,.art-caption,.invitation-section>p:not(.eyebrow),
 .site-footer [class*="text-white/"],main:not(:has(.editorial-home)) .text-text-secondary,
-main:not(:has(.editorial-home)) .text-text-muted { color:var(--foil-muted); }
+main:not(:has(.editorial-home)) .text-text-muted,
+main:not(:has(.editorial-home)) .text-white,main:not(:has(.editorial-home)) [class*='text-white/'] { color:var(--foil-muted); }
 main:not(:has(.editorial-home)),main:not(:has(.editorial-home)) section.bg-white,
 main:not(:has(.editorial-home)) .bg-background-light,main:not(:has(.editorial-home)) .text-text-main,
 main:not(:has(.editorial-home)) .bg-white:not(section),.card-modern,.card-3d,.glass-card { color:var(--foil-body); }
 .world-card,.world-card:hover,.editorial-link,.editorial-link.light,.journal-entry,
 .btn-primary,.btn-secondary,.btn-outline,main:not(:has(.editorial-home)) .bg-primary-coral { color:var(--foil-gold); }
-.btn-primary,.btn-secondary,.btn-outline { border-color:#efd08b80; }
+.btn-primary,.btn-secondary,.btn-outline { border-color:#ffd70080; }
 .btn-outline:hover { color:var(--foil-highlight); }
 .editorial-link:hover,.editorial-link.light:hover { color:var(--foil-highlight); }
 :focus-visible { outline-color:var(--foil-highlight); }
 main input,main textarea,main select,.site-header select option { color:#102d55; }
-@supports ((background-clip:text) or (-webkit-background-clip:text)) {
-  .hero-editorial-content h1,.hero-editorial-content h1 em,.editorial-home .editorial-title,
-  .editorial-home .world-copy h3,.editorial-home .journal-entry h3,
-  main:not(:has(.editorial-home)) h1,main:not(:has(.editorial-home)) h2,
-  main:not(:has(.editorial-home)) section.text-white h1,main:not(:has(.editorial-home)) section.text-white h2 {
-    background-image:var(--foil-finish);
-    background-clip:text;
-    -webkit-background-clip:text;
-    color:transparent;
-    -webkit-text-fill-color:transparent;
-  }
-}
 @media (forced-colors:active) {
   .hero-editorial-content h1,.hero-editorial-content h1 em,.editorial-home .editorial-title,
   .editorial-home .world-copy h3,.editorial-home .journal-entry h3,
   main:not(:has(.editorial-home)) h1,main:not(:has(.editorial-home)) h2,
   main:not(:has(.editorial-home)) section.text-white h1,main:not(:has(.editorial-home)) section.text-white h2 {
-    background-image:none; color:CanvasText; -webkit-text-fill-color:CanvasText;
+    color:CanvasText;
   }
 }
