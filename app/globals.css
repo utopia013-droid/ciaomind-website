@@ -418,7 +418,7 @@ header.site-header,header.site-header[data-brand-mode='rest'],header.site-header
 .arch { border-color:#c1ddf980; background:linear-gradient(90deg,#5d8abe55,#dce9f555 16%,#396da22a 44%,#081e4080 85%); }
 .arch-three { background:#12365f; }
 .hero-editorial-content h1 em,.hero-editorial-content .eyebrow,.invitation-section .eyebrow { color:#a8d8ff; }
-.editorial-body,.section-heading>p,.world-copy>p:last-of-type,.journal-entry p,.journal-entry time,.world-copy .eyebrow,.site-footer .text-white\\/80,.site-footer .text-white\\/75 { color:#dce9f5; }
+.editorial-body,.section-heading>p,.world-copy>p:last-of-type,.journal-entry p,.journal-entry time,.world-copy .eyebrow,.site-footer .text-white\/80,.site-footer .text-white\/75 { color:#dce9f5; }
 .worlds-section,.invitation-section { background:linear-gradient(120deg,#0c284e,#19477d); color:#f2f7ff; }
 .world-card,.world-card:hover,.editorial-link,.journal-entry { color:#f2f7ff; border-color:#a8d8ff55; }
 .world-visual,.world-1 .world-visual,.world-2 .world-visual,.perspective-art { background:linear-gradient(135deg,#102b51,#477eaf 44%,#193f70 72%,#0b254a); }
