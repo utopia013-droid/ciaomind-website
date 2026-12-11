@@ -452,12 +452,13 @@ main:not(:has(.editorial-home)) .bg-white:not(section),.card-modern,.card-3d,.gl
 .brand-outer,.brand-core { fill:#a9c7ff; }
 .site-footer [class*="text-white/"] { color:#e7edff; }
 
-/* Pure gold typography — solid #FFD700 on EU velvet blue. */
+/* Polished 24K-inspired metallic gold typography on EU velvet blue. */
 :root {
-  --foil-gold:#ffd700;
-  --foil-highlight:var(--foil-gold);
-  --foil-body:var(--foil-gold);
-  --foil-muted:var(--foil-gold);
+  --foil-gold:#edbd45;
+  --foil-highlight:#ffe48b;
+  --foil-body:#f0c64e;
+  --foil-muted:#e9c15b;
+  --foil-finish:linear-gradient(180deg,#e1ad2f 0%,#ffdc62 26%,#fff0a5 43%,#c99421 53%,#e0ad30 68%,#ffdc62 90%,#e6b640 100%);
 
   --color-text-main:var(--foil-body);
   --color-accent-gold:var(--foil-gold);
@@ -492,7 +493,7 @@ main:not(:has(.editorial-home)) .bg-background-light,main:not(:has(.editorial-ho
 main:not(:has(.editorial-home)) .bg-white:not(section),.card-modern,.card-3d,.glass-card { color:var(--foil-body); }
 .world-card,.world-card:hover,.editorial-link,.editorial-link.light,.journal-entry,
 .btn-primary,.btn-secondary,.btn-outline,main:not(:has(.editorial-home)) .bg-primary-coral { color:var(--foil-gold); }
-.btn-primary,.btn-secondary,.btn-outline { border-color:#ffd70080; }
+.btn-primary,.btn-secondary,.btn-outline { border-color:#edbd4580; }
 .btn-outline:hover { color:var(--foil-highlight); }
 .editorial-link:hover,.editorial-link.light:hover { color:var(--foil-highlight); }
 :focus-visible { outline-color:var(--foil-highlight); }
@@ -504,4 +505,34 @@ main input,main textarea,main select,.site-header select option { color:#102d55;
   main:not(:has(.editorial-home)) section.text-white h1,main:not(:has(.editorial-home)) section.text-white h2 {
     color:CanvasText;
   }
+}
+
+/* Large lettering reflects gold; small copy uses opaque gold for legibility. */
+.brand-letters,.brand-logo-inverse .brand-letters {
+  fill:var(--foil-gold);
+  filter:drop-shadow(0 -0.55px 0 #ffe48b) drop-shadow(0 0.75px 0 #a56d13);
+}
+@supports ((background-clip:text) or (-webkit-background-clip:text)) {
+  .hero-editorial-content h1,.hero-editorial-content h1 em,
+  .editorial-home .editorial-title,.editorial-home .world-copy h3,
+  .editorial-home .journal-entry h3,.perspective-art>span,.visual-symbol,
+  main:not(:has(.editorial-home)) h1,main:not(:has(.editorial-home)) h2,main:not(:has(.editorial-home)) h3,
+  main:not(:has(.editorial-home)) section.text-white h1,main:not(:has(.editorial-home)) section.text-white h2 {
+    background-image:var(--foil-finish);
+    background-clip:text;
+    -webkit-background-clip:text;
+    color:transparent;
+    -webkit-text-fill-color:transparent;
+    background-repeat:no-repeat;
+  }
+}
+@media (forced-colors:active) {
+  .hero-editorial-content h1,.hero-editorial-content h1 em,
+  .editorial-home .editorial-title,.editorial-home .world-copy h3,
+  .editorial-home .journal-entry h3,.perspective-art>span,.visual-symbol,
+  main:not(:has(.editorial-home)) h1,main:not(:has(.editorial-home)) h2,main:not(:has(.editorial-home)) h3,
+  main:not(:has(.editorial-home)) section.text-white h1,main:not(:has(.editorial-home)) section.text-white h2 {
+    background-image:none; color:CanvasText; -webkit-text-fill-color:CanvasText;
+  }
+  .brand-letters,.brand-logo-inverse .brand-letters { filter:none; fill:CanvasText; }
 }
