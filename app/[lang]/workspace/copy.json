@@ -1,0 +1,786 @@
+{
+  "it": {
+    "cards": [
+      [
+        "Progetti IP culturale",
+        "Coordinamento di licenza, design, campione e verifica di mercato. Compenso da definire per progetto."
+      ],
+      [
+        "Operazioni di marchio",
+        "Contenuti, localizzazione, supply chain e canali. Compensi e responsabilità da concordare."
+      ],
+      [
+        "Istituzioni culturali",
+        "Patrimonio e diritti."
+      ],
+      [
+        "Designer e marchi",
+        "Prodotto, identità e sviluppo."
+      ],
+      [
+        "Manifattura",
+        "Competenze, capacità e qualità."
+      ],
+      [
+        "Buyer e distributori",
+        "Domanda e canali."
+      ],
+      [
+        "Ecosistemi territoriali",
+        "Progetti e risorse locali."
+      ],
+      [
+        "Tecnologia e professionisti",
+        "Dati, strumenti e supporto."
+      ]
+    ],
+    "steps": [
+      [
+        "IP culturale",
+        "Fonti, licenze e approvazioni del titolare."
+      ],
+      [
+        "Design e contenuti",
+        "Specifiche, adattamento linguistico e revisione."
+      ],
+      [
+        "Produzione flessibile",
+        "Richieste di preventivo, capacità, campioni e qualità."
+      ],
+      [
+        "Marchio e canali",
+        "Posizionamento, ricerca buyer e verifica della domanda."
+      ],
+      [
+        "Consegna e cassa",
+        "Ordini, riconciliazione, crediti e feedback."
+      ]
+    ],
+    "t": [
+      "Spazio progetti",
+      "Prepara una proposta da discutere con un partner.",
+      "Il tuo ruolo",
+      "Mercato di destinazione",
+      "Prodotto, risorse disponibili e contributo richiesto",
+      "Fase da sviluppare",
+      "Interlocutori suggeriti",
+      "Registro delle evidenze",
+      "Responsabile, data, riferimento o punto aperto",
+      "Stima economica",
+      "Quantità",
+      "Prezzo unitario",
+      "Costo variabile unitario",
+      "Costi fissi di progetto",
+      "Incassi effettivi",
+      "Ricavi previsti",
+      "Saldo previsto",
+      "Unità di pareggio",
+      "Il prezzo non supera il costo unitario",
+      "Scheda progetto",
+      "Scarica la scheda",
+      "Prepara l’email",
+      "Salva sul dispositivo",
+      "Salvato. Puoi cambiare lingua.",
+      "Eliminare la bozza locale e azzerare i campi?",
+      "Azzera",
+      "Una sola bozza locale. L’email esclude evidenze e dati finanziari.",
+      "Salvataggio non riuscito. Scarica la scheda.",
+      "Distretti da verificare",
+      "Materiali e tessuti",
+      "Sviluppo prodotto",
+      "Accessori e casa",
+      "Stima in euro con vendita di tutte le unità. Incassi registrati separatamente.",
+      "Inserisci mercato e richiesta per preparare l’email.",
+      "Traduci in inglese con IA sul dispositivo",
+      "Potrebbe essere necessario scaricare un modello. Scrivi in italiano e verifica la traduzione.",
+      "Traduzione non disponibile. Puoi usare il testo originale.",
+      "Allega la traduzione verificata"
+    ]
+  },
+  "en": {
+    "cards": [
+      [
+        "Cultural IP projects",
+        "Coordinate licensing, design, samples and market validation. Project fees to be agreed."
+      ],
+      [
+        "Brand operations",
+        "Content, localization, supply chain and channels. Fees and responsibilities to be agreed."
+      ],
+      [
+        "Cultural institutions",
+        "Heritage and rights."
+      ],
+      [
+        "Designers and brands",
+        "Product and identity."
+      ],
+      [
+        "Manufacturers",
+        "Capability and quality."
+      ],
+      [
+        "Buyers and distributors",
+        "Demand and channels."
+      ],
+      [
+        "Regional ecosystems",
+        "Local projects and resources."
+      ],
+      [
+        "Technology and professionals",
+        "Data, tools and support."
+      ]
+    ],
+    "steps": [
+      [
+        "Cultural IP",
+        "Sources, licenses and rights-holder approvals."
+      ],
+      [
+        "Design and content",
+        "Specifications, localization and review."
+      ],
+      [
+        "Flexible production",
+        "RFQs, capacity, samples and quality."
+      ],
+      [
+        "Brand and channels",
+        "Positioning, buyer research and demand validation."
+      ],
+      [
+        "Delivery and cash",
+        "Orders, reconciliation, receivables and feedback."
+      ]
+    ],
+    "t": [
+      "Project workspace",
+      "Turn a project request into a brief for a partner.",
+      "Your role",
+      "Target market",
+      "Product, available resources and help needed",
+      "Where you need support",
+      "Suggested contacts",
+      "Evidence log",
+      "Owner, date, reference or open question",
+      "Project economics",
+      "Quantity",
+      "Unit price",
+      "Variable cost per unit",
+      "Fixed project costs",
+      "Cash received",
+      "Projected revenue",
+      "Estimated project balance",
+      "Break-even units",
+      "Price does not exceed unit cost",
+      "Project brief",
+      "Download brief",
+      "Draft email",
+      "Save on this device",
+      "Saved. You can switch languages.",
+      "Delete the local draft and clear the fields?",
+      "Clear",
+      "One local draft. Email excludes evidence and financial data.",
+      "Cannot save. Download the brief instead.",
+      "Districts to investigate",
+      "Materials and textiles",
+      "Product development",
+      "Accessories and home",
+      "Estimate in euros assuming all units sell. Receipts are tracked separately.",
+      "Enter your market and request to draft an email.",
+      "Translate to Italian with on-device AI",
+      "A language pack may download. Write in English and review the translation.",
+      "Translation unavailable. You can use the original text.",
+      "Include the reviewed translation"
+    ]
+  },
+  "zh": {
+    "cards": [
+      [
+        "文化 IP 项目",
+        "协调授权、设计、打样及市场验证，项目费用另行约定。"
+      ],
+      [
+        "品牌运营",
+        "内容、本地化、供应链及渠道协同，费用与责任按协议确定。"
+      ],
+      [
+        "文化机构",
+        "文化资产与权利。"
+      ],
+      [
+        "设计师与品牌",
+        "产品与品牌定位。"
+      ],
+      [
+        "制造商",
+        "产能与品质。"
+      ],
+      [
+        "买手及分销商",
+        "需求与渠道。"
+      ],
+      [
+        "地方产业生态",
+        "地方项目及资源。"
+      ],
+      [
+        "技术与专业服务",
+        "数据、工具与专业支持。"
+      ]
+    ],
+    "steps": [
+      [
+        "文化 IP",
+        "来源、授权及权利方审批。"
+      ],
+      [
+        "设计与内容",
+        "产品规格、本地化与专业复核。"
+      ],
+      [
+        "柔性制造",
+        "询报价、产能、样品及质量。"
+      ],
+      [
+        "品牌与渠道",
+        "定位、买手研究与需求验证。"
+      ],
+      [
+        "交付与资金",
+        "订单、对账、应收及反馈。"
+      ]
+    ],
+    "t": [
+      "项目工作台",
+      "把合作需求整理成一份可讨论的项目简报。",
+      "您的身份",
+      "目标市场",
+      "产品、已有资源和希望对方完成的工作",
+      "需要协助的环节",
+      "建议联系",
+      "证据记录",
+      "负责人、日期、文件编号或待确认事项",
+      "收支测算",
+      "数量",
+      "销售单价",
+      "单位变动成本",
+      "项目固定成本",
+      "实际到账",
+      "预计销售额",
+      "预计项目结余",
+      "保本数量",
+      "当前单价无法覆盖单位成本",
+      "项目简报",
+      "下载简报",
+      "生成合作邮件",
+      "保存到此设备",
+      "已保存，切换语言后可继续",
+      "删除本地草稿并清空？",
+      "清空",
+      "仅保留一份本地草稿。邮件不包含证据和财务数据。",
+      "无法保存，请下载简报",
+      "待核实的产业方向",
+      "材料与面料",
+      "产品开发",
+      "配饰与家居",
+      "按全部售出估算，金额均为欧元。实际到账单独记录。",
+      "填写需求和目标市场后即可起草邮件。",
+      "本机 AI 翻译为英语",
+      "首次使用可能下载语言包。请用中文填写并核对译文。",
+      "本机翻译暂不可用，可继续使用原文。",
+      "核对后将译文附在草稿中"
+    ]
+  },
+  "de": {
+    "cards": [
+      [
+        "Kulturelle IP-Projekte",
+        "Lizenzierung, Design, Muster und Marktprüfung koordinieren. Projektvergütung nach Vereinbarung."
+      ],
+      [
+        "Markenbetrieb",
+        "Inhalte, Lokalisierung, Lieferkette und Vertrieb. Vergütung und Verantwortung nach Vereinbarung."
+      ],
+      [
+        "Kultureinrichtungen",
+        "Kulturerbe und Rechte."
+      ],
+      [
+        "Designer und Marken",
+        "Produkt und Identität."
+      ],
+      [
+        "Hersteller",
+        "Kapazität und Qualität."
+      ],
+      [
+        "Einkäufer und Vertriebspartner",
+        "Nachfrage und Kanäle."
+      ],
+      [
+        "Regionale Ökosysteme",
+        "Lokale Projekte und Ressourcen."
+      ],
+      [
+        "Technologie und Fachleute",
+        "Daten, Werkzeuge und Unterstützung."
+      ]
+    ],
+    "steps": [
+      [
+        "Kulturelles IP",
+        "Quellen, Lizenzen und Freigaben der Rechteinhaber."
+      ],
+      [
+        "Design und Inhalte",
+        "Spezifikationen, Lokalisierung und Prüfung."
+      ],
+      [
+        "Flexible Fertigung",
+        "Angebotsanfragen, Kapazität, Muster und Qualität."
+      ],
+      [
+        "Marke und Kanäle",
+        "Positionierung, Einkäufersuche und Nachfrageprüfung."
+      ],
+      [
+        "Lieferung und Zahlungsfluss",
+        "Aufträge, Abstimmung, Forderungen und Feedback."
+      ]
+    ],
+    "t": [
+      "Projektbereich",
+      "Erstellen Sie ein Projektprofil für Ihre Partner.",
+      "Ihre Rolle",
+      "Zielmarkt",
+      "Produkt, Ressourcen und gewünschter Beitrag",
+      "Unterstützung bei",
+      "Mögliche Ansprechpartner",
+      "Nachweise",
+      "Verantwortliche, Datum, Beleg oder offene Frage",
+      "Kalkulation",
+      "Menge",
+      "Stückpreis",
+      "Variable Stückkosten",
+      "Fixkosten",
+      "Zahlungseingang",
+      "Erwarteter Umsatz",
+      "Erwarteter Saldo",
+      "Gewinnschwelle in Stück",
+      "Der Preis übersteigt die Stückkosten nicht",
+      "Projektprofil",
+      "Profil herunterladen",
+      "E-Mail entwerfen",
+      "Lokal speichern",
+      "Gespeichert. Sprachwechsel möglich.",
+      "Lokalen Entwurf löschen und Felder leeren?",
+      "Leeren",
+      "Ein lokaler Entwurf. Die E-Mail enthält keine Nachweise oder Finanzdaten.",
+      "Speichern fehlgeschlagen. Profil herunterladen.",
+      "Zu prüfende Regionen",
+      "Materialien und Stoffe",
+      "Produktentwicklung",
+      "Accessoires und Wohnen",
+      "Schätzung in Euro bei vollständigem Verkauf. Eingänge separat erfasst.",
+      "Zielmarkt und Anfrage für die E-Mail eingeben.",
+      "Mit lokaler KI ins Englische übersetzen",
+      "Ein Sprachpaket kann heruntergeladen werden. Bitte auf Deutsch schreiben und die Übersetzung prüfen.",
+      "Übersetzung nicht verfügbar. Der Originaltext kann verwendet werden.",
+      "Geprüfte Übersetzung beifügen"
+    ]
+  },
+  "fr": {
+    "cards": [
+      [
+        "Projets de PI culturelle",
+        "Coordination des licences, du design, des échantillons et de la validation du marché. Honoraires à convenir."
+      ],
+      [
+        "Opérations de marque",
+        "Contenus, localisation, chaîne d’approvisionnement et distribution. Honoraires et responsabilités à convenir."
+      ],
+      [
+        "Institutions culturelles",
+        "Patrimoine et droits."
+      ],
+      [
+        "Designers et marques",
+        "Produit et identité."
+      ],
+      [
+        "Fabricants",
+        "Capacité et qualité."
+      ],
+      [
+        "Acheteurs et distributeurs",
+        "Demande et canaux."
+      ],
+      [
+        "Écosystèmes territoriaux",
+        "Projets et ressources locales."
+      ],
+      [
+        "Technologie et professionnels",
+        "Données, outils et accompagnement."
+      ]
+    ],
+    "steps": [
+      [
+        "PI culturelle",
+        "Sources, licences et approbations des titulaires."
+      ],
+      [
+        "Design et contenus",
+        "Spécifications, localisation et révision."
+      ],
+      [
+        "Production flexible",
+        "Demandes de devis, capacité, échantillons et qualité."
+      ],
+      [
+        "Marques et canaux",
+        "Positionnement, recherche d’acheteurs et validation de la demande."
+      ],
+      [
+        "Livraison et trésorerie",
+        "Commandes, rapprochements, créances et retours."
+      ]
+    ],
+    "t": [
+      "Espace projet",
+      "Préparez une proposition à discuter avec un partenaire.",
+      "Votre rôle",
+      "Marché cible",
+      "Produit, ressources et contribution attendue",
+      "Étape à accompagner",
+      "Interlocuteurs suggérés",
+      "Justificatifs",
+      "Responsable, date, référence ou question ouverte",
+      "Simulation économique",
+      "Quantité",
+      "Prix unitaire",
+      "Coût variable unitaire",
+      "Coûts fixes",
+      "Encaissements réels",
+      "Ventes prévues",
+      "Solde estimé",
+      "Seuil de rentabilité en unités",
+      "Prix inférieur ou égal au coût unitaire",
+      "Fiche projet",
+      "Télécharger la fiche",
+      "Préparer le courriel",
+      "Enregistrer sur cet appareil",
+      "Enregistré. Vous pouvez changer de langue.",
+      "Effacer le brouillon local et les champs ?",
+      "Effacer",
+      "Un seul brouillon local. Le courriel exclut justificatifs et données financières.",
+      "Échec de sauvegarde. Téléchargez la fiche.",
+      "Territoires à étudier",
+      "Matières et textiles",
+      "Développement produit",
+      "Accessoires et maison",
+      "Estimation en euros si tout est vendu. Encaissements suivis séparément.",
+      "Indiquez le marché et votre demande pour préparer le courriel.",
+      "Traduire en anglais avec l’IA locale",
+      "Un modèle peut être téléchargé. Écrivez en français et vérifiez la traduction.",
+      "Traduction indisponible. Utilisez le texte original.",
+      "Joindre la traduction vérifiée"
+    ]
+  },
+  "es": {
+    "cards": [
+      [
+        "Proyectos de PI cultural",
+        "Coordinación de licencias, diseño, muestras y validación de mercado. Honorarios por acordar."
+      ],
+      [
+        "Operaciones de marca",
+        "Contenidos, localización, cadena de suministro y canales. Honorarios y responsabilidades por acordar."
+      ],
+      [
+        "Instituciones culturales",
+        "Patrimonio y derechos."
+      ],
+      [
+        "Diseñadores y marcas",
+        "Producto e identidad."
+      ],
+      [
+        "Fabricantes",
+        "Capacidad y calidad."
+      ],
+      [
+        "Compradores y distribuidores",
+        "Demanda y canales."
+      ],
+      [
+        "Ecosistemas territoriales",
+        "Proyectos y recursos locales."
+      ],
+      [
+        "Tecnología y profesionales",
+        "Datos, herramientas y apoyo."
+      ]
+    ],
+    "steps": [
+      [
+        "PI cultural",
+        "Fuentes, licencias y aprobaciones de titulares."
+      ],
+      [
+        "Diseño y contenidos",
+        "Especificaciones, localización y revisión."
+      ],
+      [
+        "Producción flexible",
+        "Solicitudes de presupuesto, capacidad, muestras y calidad."
+      ],
+      [
+        "Marca y canales",
+        "Posicionamiento, búsqueda de compradores y validación de demanda."
+      ],
+      [
+        "Entrega y tesorería",
+        "Pedidos, conciliación, cuentas por cobrar y comentarios."
+      ]
+    ],
+    "t": [
+      "Espacio de proyectos",
+      "Prepara una propuesta para conversar con un socio.",
+      "Tu función",
+      "Mercado objetivo",
+      "Producto, recursos y ayuda solicitada",
+      "Etapa que requiere apoyo",
+      "Contactos sugeridos",
+      "Registro de evidencias",
+      "Responsable, fecha, referencia o duda",
+      "Estimación económica",
+      "Cantidad",
+      "Precio unitario",
+      "Coste variable unitario",
+      "Costes fijos",
+      "Cobros reales",
+      "Ventas previstas",
+      "Saldo estimado",
+      "Unidades para cubrir costes",
+      "El precio no supera el coste unitario",
+      "Ficha del proyecto",
+      "Descargar ficha",
+      "Preparar correo",
+      "Guardar en este dispositivo",
+      "Guardado. Puedes cambiar de idioma.",
+      "¿Eliminar el borrador local y vaciar los campos?",
+      "Borrar",
+      "Un borrador local. El correo excluye evidencias y datos financieros.",
+      "No se pudo guardar. Descarga la ficha.",
+      "Distritos por verificar",
+      "Materiales y tejidos",
+      "Desarrollo de producto",
+      "Accesorios y hogar",
+      "Estimación en euros si se vende todo. Cobros por separado.",
+      "Indica el mercado y la solicitud para redactar el correo.",
+      "Traducir al inglés con IA local",
+      "Puede descargarse un modelo. Escribe en español y revisa la traducción.",
+      "Traducción no disponible. Puedes usar el original.",
+      "Adjuntar la traducción revisada"
+    ]
+  },
+  "pt": {
+    "cards": [
+      [
+        "Projetos de IP cultural",
+        "Coordenar licenças, design, amostras e validação de mercado. Honorários a acordar."
+      ],
+      [
+        "Operações de marca",
+        "Conteúdos, localização, cadeia de fornecimento e canais. Honorários e responsabilidades a acordar."
+      ],
+      [
+        "Instituições culturais",
+        "Património e direitos."
+      ],
+      [
+        "Designers e marcas",
+        "Produto e identidade."
+      ],
+      [
+        "Fabricantes",
+        "Capacidade e qualidade."
+      ],
+      [
+        "Compradores e distribuidores",
+        "Procura e canais."
+      ],
+      [
+        "Ecossistemas regionais",
+        "Projetos e recursos locais."
+      ],
+      [
+        "Tecnologia e profissionais",
+        "Dados, ferramentas e apoio."
+      ]
+    ],
+    "steps": [
+      [
+        "IP cultural",
+        "Fontes, licenças e aprovação do titular."
+      ],
+      [
+        "Design e conteúdos",
+        "Especificações, localização e revisão."
+      ],
+      [
+        "Produção flexível",
+        "Pedidos de cotação, capacidade, amostras e qualidade."
+      ],
+      [
+        "Marca e canais",
+        "Posicionamento, pesquisa de compradores e validação da procura."
+      ],
+      [
+        "Entrega e caixa",
+        "Encomendas, reconciliação, recebimentos e feedback."
+      ]
+    ],
+    "t": [
+      "Espaço de projetos",
+      "Prepare uma proposta para discutir com um parceiro.",
+      "A sua função",
+      "Mercado-alvo",
+      "Produto, recursos e apoio solicitado",
+      "Etapa a apoiar",
+      "Contactos sugeridos",
+      "Registo de evidências",
+      "Responsável, data, referência ou dúvida",
+      "Simulação económica",
+      "Quantidade",
+      "Preço unitário",
+      "Custo variável unitário",
+      "Custos fixos",
+      "Recebimentos reais",
+      "Vendas previstas",
+      "Saldo estimado",
+      "Unidades para cobrir custos",
+      "O preço não supera o custo unitário",
+      "Ficha de projeto",
+      "Descarregar ficha",
+      "Preparar e-mail",
+      "Guardar neste dispositivo",
+      "Guardado. Pode mudar de idioma.",
+      "Eliminar o rascunho local e limpar os campos?",
+      "Limpar",
+      "Um rascunho local. O e-mail exclui evidências e dados financeiros.",
+      "Falha ao guardar. Descarregue a ficha.",
+      "Regiões a verificar",
+      "Materiais e tecidos",
+      "Desenvolvimento de produto",
+      "Acessórios e casa",
+      "Estimativa em euros com venda total. Recebimentos em separado.",
+      "Indique o mercado e o pedido para preparar o e-mail.",
+      "Traduzir para inglês com IA local",
+      "Poderá ser transferido um modelo. Escreva em português e reveja a tradução.",
+      "Tradução indisponível. Pode usar o original.",
+      "Incluir a tradução revista"
+    ]
+  },
+  "ja": {
+    "cards": [
+      [
+        "文化IPプロジェクト",
+        "ライセンス、デザイン、試作品、市場検証を調整。報酬は協議の上決定。"
+      ],
+      [
+        "ブランド運営",
+        "コンテンツ、ローカライズ、供給網、販路。報酬と責任は協議の上決定。"
+      ],
+      [
+        "文化機関",
+        "文化遺産と権利。"
+      ],
+      [
+        "デザイナー・ブランド",
+        "製品と独自性。"
+      ],
+      [
+        "製造業者",
+        "生産能力と品質。"
+      ],
+      [
+        "買い手・流通業者",
+        "需要と販路。"
+      ],
+      [
+        "地域の産業組織",
+        "地域のプロジェクトと資源。"
+      ],
+      [
+        "技術・専門家",
+        "データ、ツール、支援。"
+      ]
+    ],
+    "steps": [
+      [
+        "文化IP",
+        "出典、ライセンス、権利者の承認。"
+      ],
+      [
+        "デザインとコンテンツ",
+        "仕様、ローカライズ、レビュー。"
+      ],
+      [
+        "柔軟な生産",
+        "見積依頼、生産能力、試作品、品質。"
+      ],
+      [
+        "ブランドと販路",
+        "ポジショニング、買い手の調査、需要の検証。"
+      ],
+      [
+        "納品と資金",
+        "受注、照合、入金、フィードバック。"
+      ]
+    ],
+    "t": [
+      "プロジェクト作業室",
+      "協業先と話し合うための企画書を作成します。",
+      "お立場",
+      "対象市場",
+      "製品、利用可能な資源、依頼内容",
+      "支援が必要な工程",
+      "相談先の候補",
+      "根拠資料の記録",
+      "担当者、日付、資料番号、未確認事項",
+      "収支試算",
+      "数量",
+      "販売単価",
+      "単位変動費",
+      "固定費",
+      "入金実績",
+      "予想売上",
+      "予想収支",
+      "損益分岐数量",
+      "単価が単位変動費以下です",
+      "企画概要",
+      "概要をダウンロード",
+      "メールを作成",
+      "この端末に保存",
+      "保存しました。言語を変更できます。",
+      "端末の下書きを削除し、入力を消去しますか？",
+      "消去",
+      "保存は1件のみ。メールに根拠資料や財務情報は含まれません。",
+      "保存できません。概要をダウンロードしてください。",
+      "調査候補地域",
+      "素材・織物",
+      "製品開発",
+      "雑貨・インテリア",
+      "全数販売を仮定したユーロ建て試算です。入金実績は別に記録します。",
+      "市場と依頼内容を入力してください。",
+      "端末のAIで英語に翻訳",
+      "言語パックがダウンロードされる場合があります。日本語で入力し、訳文を確認してください。",
+      "翻訳を利用できません。原文のまま続行できます。",
+      "確認した訳文を添付"
+    ]
+  }
+}
