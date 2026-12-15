@@ -12,6 +12,7 @@ export function generateStaticParams() { return locales.map(lang=>({lang})); }
 export function generateMetadata({ params: { lang } }: { params: { lang: string } }): Metadata {
   const zh = lang === 'zh';
   return {
+    manifest: '/ciaomind.webmanifest',
     metadataBase: new URL(company.website),
     verification: { google: 'BCzndz9cNhhBv22fXOGM9UqXwErfYZrQyzxGFtn-WjQ' },
     icons: { icon: [{ url: '/brand/ciaomind-icon-green.svg', type: 'image/svg+xml' }], apple: '/brand/ciaomind-icon-green.png' },

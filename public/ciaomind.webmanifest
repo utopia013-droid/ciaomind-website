@@ -1,0 +1,17 @@
+{
+  "name": "CIAOMIND",
+  "short_name": "CIAOMIND",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#071b50",
+  "background_color": "#071b50",
+  "icons": [
+    {
+      "src": "/brand/ciaomind-icon-green.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
