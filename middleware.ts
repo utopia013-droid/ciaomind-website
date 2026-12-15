@@ -1,23 +1,25 @@
 import createMiddleware from 'next-intl/middleware';
+import {NextRequest, NextResponse} from 'next/server';
 import {locales} from './lib/i18n';
 
-// On the first visit, negotiate the browser's Accept-Language preferences.
-// On subsequent visits, prefer the user's explicit choice stored in NEXT_LOCALE.
-// Explicit /en/, /it/, etc. URLs remain authoritative and update the preference.
-// Never infer a person's preferred language solely from their IP country.
-export default createMiddleware({
-  locales,
-  defaultLocale: 'en',
-  localePrefix: 'always',
-  localeDetection: true,
-  localeCookie: {
-    name: 'NEXT_LOCALE',
-    sameSite: 'lax',
-    path: '/',
-    maxAge: 60 * 60 * 24 * 365
-  }
-});
+const handleLocale=createMiddleware({locales,defaultLocale:'en',localePrefix:'always',localeDetection:false,localeCookie:false});
 
+export default function middleware(request:NextRequest){
+ const path=request.nextUrl.pathname;
+ if(locales.some(l=>path==='/'+l || path.startsWith('/'+l+'/'))) return handleLocale(request);
+ const saved=request.cookies.get('CM_LANG')?.value;
+ const preferences=(request.headers.get('accept-language')||'').toLowerCase().split(',').map(item=>{
+   const [tag,q]=item.trim().split(/\s*;\s*q\s*=\s*/);
+   return {lang:tag.split('-')[0],weight:q===undefined?1:Number(q)};
+ }).filter(p=>p.weight>0 && p.weight<=1).sort((a,b)=>b.weight-a.weight);
+ const lang=locales.find(l=>l===saved) || preferences.find(p=>locales.some(l=>l===p.lang))?.lang || 'en';
+ const url=request.nextUrl.clone();
+ url.pathname='/'+lang+path;
+ const response=NextResponse.redirect(url,307);
+ response.headers.set('Cache-Control','private, no-store');
+ response.headers.set('Vary','Accept-Language, Cookie');
+ return response;
+}
 export const config = {
   matcher: ['/((?!api|_next|.*\\..*).*)']
 };
